@@ -17,3 +17,6 @@ reproductible de 40 000 avis (`reviews_sample.csv`, random_state=42, textes tron
 
 ## Régénérer l'échantillon (optionnel)
 Mettre le CSV complet dans `data/` puis lancer `python make_sample.py`.
+
+## Auteur
+selim
